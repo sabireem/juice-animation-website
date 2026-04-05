@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍊 Fanta Aranciata — Immersive Scrollytelling Experience
 
-## Getting Started
+[![Awwwards](https://img.shields.io/badge/Awwwards-Inspiration-orange)](https://www.awwwards.com/)
+[![Next.js](https://img.shields.io/badge/Next.js-14-black)](https://nextjs.org/)
+[![Framer Motion](https://img.shields.io/badge/Framer_Motion-Latest-blue)](https://www.framer.com/motion/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.0-38bdf8)](https://tailwindcss.com/)
 
-First, run the development server:
+A high-performance, cinematic scrollytelling landing page for **Fanta Aranciata**. This project leverages scroll-linked canvas animations, motion-synced typography, and premium aesthetics to create a world-class digital brand experience.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Experience Highlights
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Scroll-Driven Frame Animation**: 40-frame high-resolution sequence rendered via HTML5 Canvas for 60FPS fluid motion.
+- **Dynamic Scrollytelling**: Content fades and transforms in perfect sync with the product's disassembly and reassembly.
+- **Premium Aesthetics**: Pure dark mode with vibrant "Fanta Orange" accents, glassmorphism, and subtle glow effects.
+- **Ultra-Smooth UX**: Powered by Framer Motion's `useScroll` and `useSpring` for frictionless interaction.
+- **Engineered for Speed**: Next.js 14 App Router with optimized image preloading and high-performance canvas rendering.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠️ Technology Stack
 
-To learn more about Next.js, take a look at the following resources:
+| Layer | Technology |
+| :--- | :--- |
+| **Framework** | Next.js 14 (App Router) |
+| **Animation** | Framer Motion (Scroll tracking & Springs) |
+| **Rendering** | HTML5 Canvas (Hardware-accelerated) |
+| **Styling** | Tailwind CSS 4.0 |
+| **Typography** | Google Fonts (Outfit) |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📦 Getting Started
 
-## Deploy on Vercel
+### Prerequisites
+- Node.js 18.x or later
+- npm or pnpm
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Installation
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/sabireem/juice-animation-website.git
+   cd juice-animation-website
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production**
+   ```bash
+   npm run build
+   ```
+
+---
+
+## 🎨 Design Philosophy
+
+The website background is precisely color-matched to the product sequence frame edges (**#050505**), creating a seamless depth-of-field effect. Every typography element follows a minimalist, tracking-tight approach to maintain a luxury editorial feel.
+
+---
+
+## 📜 License
+
+This project is for educational and portfolio demonstration purposes.
+
+*Crafted with 🧡 by [Sabi](https://github.com/sabireem)*
